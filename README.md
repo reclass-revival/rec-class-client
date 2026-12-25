@@ -1,6 +1,6 @@
 PROPRIETARY PROJECT — ALL RIGHTS RESERVED
 
-Copyright (c) 2026 RecClass. All rights reserved.
+Copyright (c) 2026 ReClass. All rights reserved.
 
 This repository and its contents are private intellectual property of the repository owner.
 
